@@ -1,3 +1,3 @@
-Bloom is a modern wedding website to make wedding planning less stressful. It's purpose is to give guests the option of RSVP'ing online, and other optimizations to have all the information they need at their fingertips. This will also make it easier for the couple to keep track of all of information and send updates as needed. All illustrations are done by Karis Naumann.
+Bloom is a modern wedding website to make wedding planning less stressful. It's purpose is to allow users to create a simple functional wedding website builder. The personalized page will give guests the option of RSVP'ing online, access the location of the venue, and other optimizations to have all the information they need at their fingertips. The creator of the page will also be able to access all of the RSVP's to check in on who is coming on the information provided in that form.
 
 Welcome to Bloom.

@@ -107,68 +107,61 @@
 -   What if the user wants to delete or cancel a project?
     -   User will see a delete button in the project page
 -   What if the user wants to add images to their project?
-    -   User will be able to add local images that will display in the project description.
+    -   The background image will be an option from a preset list but a profile image can be used
 -   When a user creates a new project, where will they be redirected?
-    -   User will be redirected to the new project page `/:projectId`.
+    -   User will be redirected to the new project page `/:username`.
 
 ### Acceptance Criteria
 
 1. Given that I'm a logged in user
-    - Then I will be able to see and click on `Start a Project` button
-2. When I clicked on `Start a Project`
-    - I will be redirected to `/new-project` page with a form field of name and description, and project thumbnail. The name and description field will be required.
-3. When I create a new project
-    - Project will be associated with my user id is created and user will be redirected to the `/:projectId` page.
+    - Then I will be able to see and click on `Build a page` button
+2. When I clicked on `Build a page`
+    - I will be redirected to `/page-builder` page with a form to be filled out with the users information
+3. When I create a new page
+    - Project will be associated with my username is created and user will be redirected to the `/:username` page.
 4. When I delete a project
     - Project will be deleted and user will be redirected to the `/` page
-5. When I add images to the project
-    - User will be prompted to add images from their local files, then they will be saved through AWS and displayed in the project feed
 
-# Make a donation to the project
+# Make changes to the page
 
-##### As a logged-in user, I want to be able to make donations
+##### As a logged-in user, I want to be able to make changes to my page
 
 ### Questions
 
--   Where will a logged in user be able to make a donation?
-    -   Any user can navigate to specific project, and logged in users can donate or make a donation to the project
--   When making a donation, what will the user see?
-    -   Users can add an amount they want to give along with an optional comment.
--   When a user makes a pledge, where will they be redirected?
-    -   Users will be redirected the `/projectId` and they will see their comments on the comment feed in the project portion.
-
+-   Where will a logged in user be able to make changes?
+    -   Any user can navigate to their specific page, and the owner of that page can edit it based upon the preset styles
+-   When making changes, what will the user see?
+    -   The user will be redirected to the edit page.
+-   When a user is finished making changes, where will they be redirected?
+    -   Users will be redirected the `/username` 
 ### Acceptance Criteria
 
 1. Given that I'm a logged in user
-    - Then I will be able click on `Donate` button
+    - Then I will be able click on `Edit` button
 2. Given that I'm a logged out user
-    - When I click on the `Donate` button, the login or signup modal will appear
-2. When I clicked on `Donate`
-    - Then a modal will appear with an amount to give, an optional comment, and whether or not the user wants to be anonymous
-3. When submit a Donation
-    - I will be redirected to the `/projectId` page, with the total amount updated and the number of pledges updated
+    - I will not see an edit option
+2. When I clicked on `Edit`
+    - Then I will be directed to the edit page
+3. When submit an edit
+    - I will be redirected to the `/username` page
 4. When I submit an anonymous donation
     - If I make a comment, the user will have an anonymous title.
 
-# Find projects by location
+# Find pages by username
 
-##### As a user, I want to be able to find projects by location
+##### As a user, I want to be able to find projects by username
 
 ### Questions
 
 -   What will the user see on the home page?
-    -   User will see a list of projects in `createdAt` order.
--   What information will be displayed for each project on the home page?
-    -   Users can see the thumbnail image of the project, the location, name, description, and current money raised for the project
--   Can the user filter projects?
-    -   User can filter projects by location.
--   Can users search for projects
-    -   There will be a search feature that will display each project related to the search input, that has direct links to the `/projectId`
+    -   User will see an example template.t
+-   Can users search for pages
+    -   There will be a search feature that will display each project related to the search input, that has direct links to the `/username`
 
 ### Acceptance Criteria
 
 1. Given that I'm a user
-    - Then I will be able to see all projects in the home page ordered by `createdAt`
+    - Then I will be able to see all pages
 2. When I filter by location
     - The feed on the home page displays the projects specific to the location selected below the navbar
 3. When I select a project

@@ -162,7 +162,6 @@
 
 1. Given that I'm a user
     - Then I will be able to see all pages
-2. When I filter by location
-    - The feed on the home page displays the projects specific to the location selected below the navbar
-3. When I select a project
-    - User will redirected `/projectId` route
+2. When I search
+    - I will see pages based upon username match
+

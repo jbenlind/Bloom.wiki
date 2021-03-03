@@ -147,7 +147,6 @@
 4. When I submit an anonymous donation
     - If I make a comment, the user will have an anonymous title.
 
-# Find pages by username
 
 ##### As a user, I want to be able to find projects by username
 
@@ -164,4 +163,21 @@
     - Then I will be able to see all pages
 2. When I search
     - I will see pages based upon username match
+
+
+##### As a user, I want to be able to view guest rsvp's
+
+### Questions
+
+-   What will the user see on their page?
+    -   User will see a list of all rsvps
+-   Can users see more info
+    -   The user will have the ability to select an rsvp to get an extended view
+
+### Acceptance Criteria
+
+1. Given that I'm a user
+    - Then I will see who has rsvp'd
+2. When I select an rsvp
+    - I will see all information pertaining to the rsvp
 

@@ -1,3 +1,3 @@
 Bloom is a modern wedding website builder to make wedding planning less stressful. It's purpose is to allow users to create a simple functional wedding websites. The personalized page will give guests the option of RSVP'ing online, access the location of the venue, and other optimizations to have all the information they need at their fingertips. The creator of the page will also be able to access all of the RSVP's to check in on who is attending, and other information provided on the form.
 
-Welcome to Bloom
+Welcome to Bloom!
